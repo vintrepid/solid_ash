@@ -45,7 +45,7 @@ defmodule SolidAsh.MixProject do
       # compatibility fix (EEF-CVE-2026-117656); return to Hex once released.
       {:ash_authentication,
        git: "https://github.com/vintrepid/ash_authentication.git",
-       ref: "4f41b77d56fdb44e2c3d8fc2459d42df61e6c2b2"},
+       ref: "2755f8fc8a196a1184265094ade960f802646e57"},
       {:ash_postgres, ">= 2.15.2"},
       {:ash_cloak, ">= 0.5.0"},
       # Keep the documented security floors even in a host with older locks.
