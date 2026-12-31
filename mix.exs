@@ -39,13 +39,13 @@ defmodule SolidAsh.MixProject do
       # JournalAsh is independent of SolidAsh; this immutable public commit is
       # the lower-layer journal contract validated by this library.
       {:journal_ash,
-       github: "vintrepid/journal_ash", ref: "ae075d5d49b9c6e528ee0bb8474dfeca7fb7ec70"},
+       github: "vintrepid/journal_ash", ref: "0aec525effc9a879598fe83f9136bf19643c8df0"},
       # Upstream 4.15 caps Assent below the Apple callback security fix.
       # This tested fork is temporarily required for the unreleased dependency
       # compatibility fix (EEF-CVE-2026-117656); return to Hex once released.
       {:ash_authentication,
        git: "https://github.com/vintrepid/ash_authentication.git",
-       ref: "c670cb4d908c3d3ad2740d3764cb4f5d44a192d4"},
+       ref: "d8c4331256092300f9a3c1ed7339111a46dc5f39"},
       {:ash_postgres, ">= 2.15.2"},
       {:ash_cloak, ">= 0.5.0"},
       # Keep the documented security floors even in a host with older locks.
